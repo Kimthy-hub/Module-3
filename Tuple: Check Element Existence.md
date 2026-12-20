@@ -10,8 +10,15 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-Add code here
+```
+a=eval(input())
+print("n" not in a)
+print("8" in a)
+```
 
 ## Output
+<img width="740" height="190" alt="image" src="https://github.com/user-attachments/assets/28fa91e1-633c-4e9c-8ce2-a10f8ef6d09c" />
+
 
 ## Result
+Thus the given program is verified and executed sucessfully
